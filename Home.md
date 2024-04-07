@@ -6,6 +6,7 @@
 * [Instant ID](https://github.com/cubiq/ComfyUI_InstantID)
 
 ## Video/movements
+* [InstantID+Animatediff](https://openart.ai/workflows/datou/instantid-animatediff/6pUr8zAS2VLVgS0eUtFH)
 * [dynamic crafter workflow](https://openart.ai/workflows/datou/dynamicrafter/quRFf6v5JFvVlgFCMPEp)
 
 * [Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
