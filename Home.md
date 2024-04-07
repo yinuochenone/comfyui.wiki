@@ -10,3 +10,4 @@
 
 * [Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
 * [Lip Sync ](https://openart.ai/workflows/jerrydavos/v30-lipsync-swapper-face-fix/tHGTqemrSrUsmym9lHuY)
+* [background change](https://openart.ai/workflows/jerrydavos/v30-bg-changer-v2/lCgtgqjT0sq97xsNq0f6)
