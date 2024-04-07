@@ -1,9 +1,11 @@
 # Notes:
+[OpenArt Workflows](https://openart.ai/workflows/leaderboard)
 ## IPAdapter plus
-[Main](https://github.com/cubiq/ComfyUI_IPAdapter_plus/tree/main?tab=readme-ov-file)
-[Nodes Reference](https://github.com/cubiq/ComfyUI_IPAdapter_plus/blob/main/NODES.md)
-[Instant ID](https://github.com/cubiq/ComfyUI_InstantID)
+* [Main](https://github.com/cubiq/ComfyUI_IPAdapter_plus/tree/main?tab=readme-ov-file)
+* [Nodes Reference](https://github.com/cubiq/ComfyUI_IPAdapter_plus/blob/main/NODES.md)
+* [Instant ID](https://github.com/cubiq/ComfyUI_InstantID)
 
 ## Video/movements
-[dynamic crafter workflow](https://openart.ai/workflows/datou/dynamicrafter/quRFf6v5JFvVlgFCMPEp)
-[Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
+* [dynamic crafter workflow](https://openart.ai/workflows/datou/dynamicrafter/quRFf6v5JFvVlgFCMPEp)
+
+* [Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
