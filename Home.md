@@ -17,3 +17,4 @@
 * [OpticalIllusionSDXL](https://civitai.com/models/161132/sdxl-controlnet-opticalpattern-optical-illusions)
 # Live Generation
 ## [CTI - Camera To Image | Live generation from camera capture | OpenPose, Lineart, Tagger](https://openart.ai/workflows/foxyflame/cti---camera-to-image-live-generation-from-camera-capture-openpose-lineart-tagger/6op9eOM0kU6Yg6UYXpud)
+![](https://cdn.openart.ai/workflow_thumbnails/jYD9lT7zaN9rWMhHzSSE/image_s1-a5xsV_1702677452188_raw.jpg)
