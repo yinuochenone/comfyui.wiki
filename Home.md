@@ -6,3 +6,4 @@
 
 ## Video/movements
 [dynamic crafter workflow](https://openart.ai/workflows/datou/dynamicrafter/quRFf6v5JFvVlgFCMPEp)
+[Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
