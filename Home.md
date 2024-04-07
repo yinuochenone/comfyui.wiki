@@ -9,8 +9,8 @@
 * [InstantID+Animatediff](https://openart.ai/workflows/datou/instantid-animatediff/6pUr8zAS2VLVgS0eUtFH)
 * [dynamic crafter workflow](https://openart.ai/workflows/datou/dynamicrafter/quRFf6v5JFvVlgFCMPEp)
 
-* [Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
-* [Lip Sync ](https://openart.ai/workflows/jerrydavos/v30-lipsync-swapper-face-fix/tHGTqemrSrUsmym9lHuY)
+1. * [Animate Anyone](https://openart.ai/workflows/jerrydavos/v30-animate-anyone-raw/cFXYnXtriOUAG98QAt6v)
+2. * [Lip Sync ](https://openart.ai/workflows/jerrydavos/v30-lipsync-swapper-face-fix/tHGTqemrSrUsmym9lHuY)
 * [background change](https://openart.ai/workflows/jerrydavos/v30-bg-changer-v2/lCgtgqjT0sq97xsNq0f6)
 
 ## CivitAi models
