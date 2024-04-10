@@ -6,6 +6,8 @@
 * [Instant ID](https://github.com/cubiq/ComfyUI_InstantID)
 
 ## Video/movements
+* [AnimatediffSDXL_depthmidas.json](https://github.com/yinuochenone/comfyui/files/14926672/AnimatediffSDXL_depthmidas.json)
+
 * [InstantID+Animatediff](https://openart.ai/workflows/datou/instantid-animatediff/6pUr8zAS2VLVgS0eUtFH)
 * [dynamic crafter workflow](https://openart.ai/workflows/datou/dynamicrafter/quRFf6v5JFvVlgFCMPEp)
 
