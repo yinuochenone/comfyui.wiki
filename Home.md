@@ -1,11 +1,22 @@
 # Notes:
 [OpenArt Workflows](https://openart.ai/workflows/leaderboard)
+## Misc
+* [Download short-clips from YouTube.](https://openart.ai/workflows/neuralunk/download-short-clips-from-youtube/cN5mvpmwStOOAHgJGD4n)
+## Optimization
+* [LCM_ModelMerge_MultiLora_WF_V1.41](https://openart.ai/workflows/kakachiex/lcm_modelmerge_multilora_wf_v141/4LYUeZgfxbPTDt8Pj7Nz)
+## Image
+* [one click remove background](https://openart.ai/workflows/tarsier_mixed_80/one-click-keying-and-background-repair/wLeo534YtwdzqNDt1Q4l)
+* [Auto Hand Refiner Workflow](https://openart.ai/workflows/akihungac/auto-hand-refiner-workflow/gR7HQUy7NrR7NqIbEREs)
+* [Ultimate Upscale](https://openart.ai/workflows/tortoise_single_60/auto-crop---ccsr---supir---ultimatesdupscale---high-quality-upscale/oV8sj9LjtWv8XoqKl5qY)
+* [Hyper realistic face swap](https://openart.ai/workflows/iahmedabdelnaby/hyper-realistic-face-swap/NHak5yfr3oLLrQMY0Ogc)
 ## IPAdapter plus
 * [Main](https://github.com/cubiq/ComfyUI_IPAdapter_plus/tree/main?tab=readme-ov-file)
 * [Nodes Reference](https://github.com/cubiq/ComfyUI_IPAdapter_plus/blob/main/NODES.md)
 * [Instant ID](https://github.com/cubiq/ComfyUI_InstantID)
 
 ## Video/movements
+* [Reversed Outpaint Hypnotizer](https://openart.ai/workflows/stoat_hidden_44/reversed-outpaint-hypnotizer/20qhosB8s5HUOshulbMX)
+* [A life in 25s](https://openart.ai/workflows/panda_fuzzy_93/a-life-in-25s/bBkS207u1DcwdeBJFqb9)
 * [AnimatediffSDXL_depthmidas.json](https://github.com/yinuochenone/comfyui/files/14926672/AnimatediffSDXL_depthmidas.json)
 
 * [InstantID+Animatediff](https://openart.ai/workflows/datou/instantid-animatediff/6pUr8zAS2VLVgS0eUtFH)
