@@ -1,10 +1,12 @@
 # Notes:
 [OpenArt Workflows](https://openart.ai/workflows/leaderboard)
 ## Misc
+* [style refs](https://openart.ai/style-palettes)
 * [Download short-clips from YouTube.](https://openart.ai/workflows/neuralunk/download-short-clips-from-youtube/cN5mvpmwStOOAHgJGD4n)
 ## Optimization
 * [LCM_ModelMerge_MultiLora_WF_V1.41](https://openart.ai/workflows/kakachiex/lcm_modelmerge_multilora_wf_v141/4LYUeZgfxbPTDt8Pj7Nz)
 ## Image
+* [ConsistentCharacter](https://openart.ai/workflows/terrier_hairy_84/consistent-character20/BRfF4XO3w9Sq0m4hiV2I)
 * [one click remove background](https://openart.ai/workflows/tarsier_mixed_80/one-click-keying-and-background-repair/wLeo534YtwdzqNDt1Q4l)
 * [Auto Hand Refiner Workflow](https://openart.ai/workflows/akihungac/auto-hand-refiner-workflow/gR7HQUy7NrR7NqIbEREs)
 * [Ultimate Upscale](https://openart.ai/workflows/tortoise_single_60/auto-crop---ccsr---supir---ultimatesdupscale---high-quality-upscale/oV8sj9LjtWv8XoqKl5qY)
