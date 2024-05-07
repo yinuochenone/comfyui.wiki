@@ -1,5 +1,6 @@
 # Notes:
 [OpenArt Workflows](https://openart.ai/workflows/leaderboard)
+[Tutorials:LatentVisionon Youtube] (https://www.youtube.com/watch?v=jc65n-viEEU&t=352s)
 ## Misc
 * [style refs](https://openart.ai/style-palettes)
 * [Download short-clips from YouTube.](https://openart.ai/workflows/neuralunk/download-short-clips-from-youtube/cN5mvpmwStOOAHgJGD4n)
