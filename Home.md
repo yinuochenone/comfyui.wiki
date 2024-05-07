@@ -1,3 +1,6 @@
+# Download links
+## SDXL
+### **Tile** [tileSDXL](https://huggingface.co/TTPlanet/TTPLanet_SDXL_Controlnet_Tile_Realistic/blob/main/README.md)
 # Notes:
 [OpenArt Workflows](https://openart.ai/workflows/leaderboard)
 [Tutorials:LatentVisionon Youtube] (https://www.youtube.com/watch?v=jc65n-viEEU&t=352s)
